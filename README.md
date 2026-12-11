@@ -151,9 +151,8 @@ Q(next) = {Q[2:0], sin}
 The design was compiled and simulated using Synopsys VCS, and the functionality was verified using DVE waveform analysis, matching the expected operation table.
 
 ## Output
-
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f249887f-1508-43c2-9390-35bde4ee355c" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8bbcd6d8-fb63-4e7a-88ff-37409923ed15" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/0674bc31-6305-45b1-8ef9-1150abfb76b1" />
 
 ## Viva-Voce Questions
 
